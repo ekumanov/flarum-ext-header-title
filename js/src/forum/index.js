@@ -36,8 +36,10 @@ app.initializers.add('ekumanov-header-title', () => {
     const size = new ResizeObserver(() => {
       intersection?.disconnect();
       const height = header.offsetHeight;
-      intersection = new IntersectionObserver(([entry], observer) => {
+      intersection = new IntersectionObserver((entries, observer) => {
         if (observer !== intersection || activeHero !== this) return;
+        // Rapid scrolling can queue multiple crossings before delivery.
+        const entry = entries[entries.length - 1];
         const above = !entry.isIntersecting && entry.boundingClientRect.bottom <= height;
         if (above !== visible) {
           visible = above;

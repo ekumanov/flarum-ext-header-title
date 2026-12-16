@@ -12,8 +12,13 @@ its post counter and navigation unchanged.
 
 ## Installation
 
-Install `ekumanov/flarum-ext-header-title` through Composer from a configured
-repository and enable **Header Title** in the admin panel. No settings, migrations,
+Run this command in your Flarum 2 directory (PHP 8.3 or later).
+
+```sh
+composer require ekumanov/flarum-ext-header-title
+```
+
+Enable **Header Title** in the admin panel. No settings, migrations,
 or additional API requests are needed. Designed for Flarum's standard header
 and discussion hero.
 
