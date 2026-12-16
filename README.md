@@ -6,7 +6,9 @@ Once the heading scrolls behind the desktop header, the title fades into the
 space between the navigation links and the account controls. Scroll back to the
 heading and the header copy fades out. Reduced motion preferences disable the fade.
 
-Long titles end in an ellipsis. Hover to read the full title. When navigation
+Click the header title (or press Enter on it) to jump back to the first post,
+just like the scrubber's "Original Post" link. Long titles end in an ellipsis.
+Hover to read the full title. When navigation
 leaves 150 pixels or less, the title disappears. Flarum's phone layout keeps
 its post counter and navigation unchanged.
 
@@ -33,6 +35,9 @@ bundle in `js/dist/forum.js`. Flarum compiles the LESS stylesheet.
   header title appears only after the original heading has left view.
 - Scroll back up, navigate home, then open a different discussion. Check for
   stale titles. Rename a discussion and verify the hover text updates.
+- Click the header title from deep in a long discussion: it should load the
+  first page, scroll to the top and drop the post number from the URL. With the
+  keyboard, Tab to it and press Enter: focus should land on the heading.
 - Try a long title with navigation links, as a guest and a member. Narrow the
   window until the title disappears. Check the links and menus still work.
 - Resize across 768px in both directions. On phones, open the drawer and use
